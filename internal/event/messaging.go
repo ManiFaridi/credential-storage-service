@@ -11,7 +11,7 @@ import (
 	handlers "github.com/eclipse-xfsc/credential-storage-service/internal/handlers/common"
 	"github.com/eclipse-xfsc/credential-storage-service/internal/model"
 	"github.com/eclipse-xfsc/credential-storage-service/internal/services"
-	"github.com/eclipse-xfsc/credential-storage-service/pkg/messaging"
+	messaging "github.com/eclipse-xfsc/nats-message-library"
 
 	"github.com/cloudevents/sdk-go/v2/event"
 	cloudeventprovider "github.com/eclipse-xfsc/cloud-event-provider"

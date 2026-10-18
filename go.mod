@@ -8,7 +8,7 @@ require (
 	github.com/eclipse-xfsc/cloud-event-provider v0.1.5
 	github.com/eclipse-xfsc/crypto-provider-core/v2 v2.3.0
 	github.com/eclipse-xfsc/microservice-core-go v1.1.2
-	github.com/eclipse-xfsc/nats-message-library v1.4.3
+	github.com/eclipse-xfsc/nats-message-library v1.5.1
 	github.com/eclipse-xfsc/oid4-vci-vp-library v1.9.2
 	github.com/eclipse-xfsc/ssi-jwt v1.2.1
 	github.com/eclipse-xfsc/ssi-jwt/v2 v2.2.0
@@ -108,6 +108,7 @@ require (
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
 	golang.org/x/arch v0.16.0 // indirect
 	golang.org/x/crypto v0.54.0 // indirect
+	golang.org/x/exp v0.0.0-20251125195548-87e1e737ad39 // indirect
 	golang.org/x/net v0.57.0 // indirect
 	golang.org/x/sync v0.22.0 // indirect
 	golang.org/x/sys v0.47.0 // indirect
