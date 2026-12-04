@@ -187,7 +187,7 @@ func loadCredentials(authModel model.AuthModel, env common.Environment, session 
 		authModel.Account,
 		authModel.TenantId).Consistency(gocql.LocalQuorum).Scan(&objects)
 
-	if err != nil && errors.Is(gocql.ErrNotFound, err) {
+	if errors.Is(err, gocql.ErrNotFound) {
 		return make(map[string]string), nil
 	} else if err != nil {
 		return nil, errors.Join(errors.New("db query error"), err)
